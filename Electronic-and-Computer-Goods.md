@@ -1,4 +1,4 @@
-*Main article: [Chink shit general](https://gitlab.com/eglumu/csg-revived/-/wikis/home "Chink shit general")*
+*Main article: [Chink shit general](https://github.com/kasik96/csg-revived/wiki "Chink shit general")*
 
 _You can help the wiki by keeping this page up-to-date._
 
@@ -292,7 +292,7 @@ FiiO E10K. They're not that cheap but they'll give you a good boom for your buck
 
 ### In-Ear Monitors
 
-See [Chink shit general/Everyday carry#Heaphones/IEMs](https://gitlab.com/eglumu/csg-revived/-/wikis/Everyday-carry#HeadphonesIEMs "Chink shit general/Everyday carry") for a comprehensive list.
+See [Chink shit general/Everyday carry#Heaphones/IEMs](https://github.com/kasik96/csg-revived/wiki/EDC#headphonesiems "Chink shit general/Everyday carry") for a comprehensive list.
 
 ### Portable Players DAPs
 
