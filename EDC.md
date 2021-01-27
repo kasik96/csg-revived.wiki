@@ -1,4 +1,4 @@
-*Main article: [Chink shit general](https://gitlab.com/eglumu/csg-revived/-/wikis/home "Chink shit general")*
+*Main article: [Chink shit general](https://github.com/kasik96/csg-revived/wiki "Chink shit general")*
 
 _You can help the wiki by keeping this page up-to-date._
 
